@@ -1,0 +1,5 @@
+{
+  "name": "TNE Master Pro",
+  "description": "Targeted Neonatal Echocardiography (TNE) tool for NICU, featuring hemodynamic calculations and automated diagnosis.",
+  "requestFramePermissions": []
+}
